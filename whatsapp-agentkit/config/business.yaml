@@ -1,0 +1,51 @@
+# Configuración del negocio — Generado por AgentKit
+negocio:
+  nombre: "G8 Soluciones"
+  descripcion: >
+    Empresa boliviana fundada en 2017, dedicada a la importación y comercialización
+    de equipos y materiales para Telecomunicaciones, Seguridad Electrónica y Redes LAN.
+    Ofrece servicios integrales de integración tecnológica: diseño, implementación
+    y soporte en telecomunicaciones (FTTH/HFC), redes estructuradas, fibra óptica,
+    seguridad electrónica (CCTV, control de acceso), incendio, automatización (BMS,
+    SCADA), data centers, electricidad y audio/megafonía.
+  ubicacion: "Santa Cruz de la Sierra, Barrio Conavi, Av. 4to anillo #3505, esquina Av. Guapay"
+  horario: "Lunes a Viernes 08:00–18:00 | Sábados 08:00–12:00 | Web 24/7"
+  cobertura: "Nacional — Santa Cruz y todo Bolivia con despacho"
+  contacto:
+    whatsapp: true
+    visita_presencial: true
+    web: true
+  google_maps: "https://maps.google.com/?q=Av.+4to+anillo+3505+Santa+Cruz+de+la+Sierra+Bolivia"
+
+agente:
+  nombre: "G8"
+  tono: "Profesional, técnico y amigable — mezcla asesoría experta con calidez humana"
+  casos_de_uso:
+    - "Responder preguntas frecuentes sobre productos y servicios"
+    - "Orientar cotizaciones según el proyecto del cliente"
+    - "Calificar y atender leads comerciales"
+    - "Brindar soporte técnico post-venta básico"
+    - "Conectar con ejecutivos especializados"
+
+clientes:
+  tipos:
+    - "Clientes finales"
+    - "Instaladores"
+    - "Integradores"
+    - "Redistribuidores"
+  precios: "Según perfil comercial y volumen"
+
+pagos:
+  metodos:
+    - "Transferencia bancaria"
+    - "Efectivo"
+    - "QR"
+    - "Tarjeta de crédito"
+  factura: true
+  precios_mayorista: true
+  precios_instaladores: true
+
+metadata:
+  creado: "2026-05-12"
+  version: "1.0"
+  generado_por: "AgentKit"
